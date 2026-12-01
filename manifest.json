@@ -3,7 +3,7 @@
 	"name": "ADO Wiki Converter",
 	"version": "0.1.0",
 	"minAppVersion": "1.4.0",
-	"description": "Converts image embeds to standard Markdown links so notes render in both Obsidian and Azure DevOps wikis.",
+	"description": "Converts image embeds to standard Markdown links so notes render in both this and Azure DevOps wikis.",
 	"author": "Mike Lister",
 	"isDesktopOnly": false
 }
