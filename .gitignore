@@ -1,0 +1,31 @@
+# vscode
+.vscode
+
+# Intellij
+*.iml
+.idea
+
+# npm
+node_modules
+
+# Don't include the compiled main.js file in the repo.
+# They should be uploaded to GitHub releases instead.
+main.js
+
+# Exclude sourcemaps
+*.map
+
+# obsidian
+data.json
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store
+
+# test coverage
+coverage
+
+# local dev settings (vault path)
+dev.local.json
+
+# docs/ is opened as an Obsidian vault; keep Obsidian's own config out of the wiki
+docs/.obsidian/

@@ -1,0 +1,84 @@
+/* ADO Wiki Converter styles. */
+
+/* Warning in the settings tab when Paste image rename would also act on our images. */
+.ado-wiki-converter-warning .setting-item-name {
+	color: var(--text-error);
+}
+
+/* Prompts: wide enough for paths, and long lists scroll so the buttons stay in view. */
+.ado-wiki-converter-modal {
+	width: min(720px, 94vw);
+}
+
+.ado-wiki-converter-preview {
+	max-height: 50vh;
+	overflow-y: auto;
+	padding-right: var(--size-4-2);
+}
+
+.ado-wiki-converter-preview ul {
+	margin: var(--size-2-1) 0 var(--size-4-2);
+}
+
+.ado-wiki-converter-preview code {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.ado-wiki-converter-totals {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.ado-wiki-converter-totals span {
+	padding: var(--size-2-1) var(--size-4-2);
+	border-radius: var(--radius-s);
+	background: var(--background-modifier-hover);
+	font-size: var(--font-ui-small);
+}
+
+.ado-wiki-converter-note {
+	margin: var(--size-4-2) 0;
+	padding: var(--size-4-2) var(--size-4-3);
+	border-left: 3px solid var(--interactive-accent);
+	background: var(--background-secondary);
+}
+
+.ado-wiki-converter-section h3 {
+	margin: var(--size-4-3) 0 0;
+	font-size: var(--font-ui-medium);
+}
+
+.ado-wiki-converter-section p {
+	margin: var(--size-2-1) 0 var(--size-4-2);
+}
+
+.ado-wiki-converter-page {
+	margin-bottom: var(--size-2-2);
+	padding: var(--size-2-2) var(--size-4-2);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+
+.ado-wiki-converter-page summary {
+	cursor: pointer;
+}
+
+.ado-wiki-converter-path {
+	font-weight: var(--font-semibold);
+	overflow-wrap: anywhere;
+}
+
+.ado-wiki-converter-count {
+	margin-left: var(--size-4-2);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.ado-wiki-converter-group {
+	margin-top: var(--size-4-2);
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
