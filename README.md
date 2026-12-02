@@ -30,7 +30,7 @@ Your wiki needs to be a **code wiki** (published from a Git repo) that you clone
 - **Nothing leaves your computer.** No network calls, no tracking, no accounts.
 
 ## Help
-Found a bug or have an idea? [Open an issue](https://github.com/mdlister/Obsidian-to-Azure-Devops/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/mdlister/Obsidian-to-Azure-Devops/issues). To help with the code, see [Contributing](CONTRIBUTING.md).
 
 ## Licence
 [MIT](LICENSE)
