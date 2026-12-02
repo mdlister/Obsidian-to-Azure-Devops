@@ -1,6 +1,6 @@
 # Settings
 
-Open them at **Settings > ADO Wiki Converter**, near the bottom of the sidebar. The defaults suit most wikis.
+Open them at **Settings > ADO Wiki Converter**, near the bottom of the sidebar, or type a setting's name in Obsidian's settings search. The defaults suit most wikis.
 
 | Setting | Default | What it does |
 |---|---|---|

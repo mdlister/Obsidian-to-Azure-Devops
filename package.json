@@ -1,6 +1,6 @@
 {
 	"name": "ado-wiki-converter",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"description": "Converts image embeds to standard Markdown links so notes render in both Obsidian and Azure DevOps wikis.",
 	"main": "main.js",
 	"type": "module",

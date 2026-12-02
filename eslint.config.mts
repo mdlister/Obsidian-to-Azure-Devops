@@ -8,6 +8,7 @@ export default defineConfig(
 		'dist',
 		'esbuild.config.mjs',
 		'version-bump.mjs',
+		'scripts/check-versions.mjs',
 		'versions.json',
 		'main.js',
 		// The wiki vault's own copy of the plugin build (git-ignored). The wiki has no other scripts.

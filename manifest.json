@@ -1,8 +1,8 @@
 {
 	"id": "ado-wiki-converter",
 	"name": "ADO Wiki Converter",
-	"version": "0.1.1",
-	"minAppVersion": "1.4.0",
+	"version": "0.2.0",
+	"minAppVersion": "1.13.0",
 	"description": "Converts image embeds to standard Markdown links so notes render in both this and Azure DevOps wikis.",
 	"author": "Mike Lister",
 	"isDesktopOnly": false
